@@ -17,7 +17,7 @@ title = {{PIDDESIGN} - Software for PID Control Education},
 
 booktitle = {IFAC Conference on Advances in PID Control},
 
-url = {https://bitbucket.org/oravec/piddesign/wiki/},
+url = {https://github.com/oravec-juraj/piddesign/wiki},
 
 year = {2012},
 
@@ -39,7 +39,7 @@ The software has been created in MATLAB-Simulink programming environment and use
 
 To install the software in a successful way, go through the following seven steps:
 
-Step 1: Download the software package from the link: https://bitbucket.org/oravec/piddesign/downloads
+Step 1: Download the software package from the link: https://github.com/oravec-juraj/piddesign
 
 Step 2: Unzip the package into the required home-folder (e.g.: MATLAB/toolbox/piddesign)
 
