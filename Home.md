@@ -1,5 +1,5 @@
 # PIDDESIGN
-*R20150513* 
+*R20210621* 
 
 ## Software description 
 
@@ -33,7 +33,7 @@ The software is recently localized into following languages:
 
 ## Software compatibility 
 
-The software has been created in MATLAB-Simulink programming environment and uses its graphical user interface to make software more interactive. Therefore it can be run in MATLAB v7 - Simulink v6.5 and newer.
+The software has been created in MATLAB-Simulink programming environment and uses its graphical user interface to make software more interactive. 
 
 ## Software installation
 
