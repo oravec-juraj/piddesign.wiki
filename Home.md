@@ -1,9 +1,9 @@
 # PIDDESIGN
-*R20210621* 
+*R20230918* 
 
 ## Software description 
 
-PIDDESIGN is a software for simple step-response-based-identification, fast PID controller tuning and effective quality test using simulation of control.
+PIDDESIGN is software for simple step-response-based identification, fast PID controller tuning, and effective quality test using simulation of control.
 
 If you use the software PIDDESIGN for research purposes, we would be happy to hear about it. Please let us know at juraj.oravec@stuba.sk.
 
@@ -25,7 +25,7 @@ year = {2012},
 
 ## Software localization 
 
-The software is recently localized into following languages:
+The software is recently localized into the following languages:
 
 * English
 
@@ -41,7 +41,7 @@ To install the software in a successful way, go through the following seven step
 
 Step 1: Download the software package from the link: https://github.com/oravec-juraj/piddesign
 
-Step 2: Unzip the package into the required home-folder (e.g.: MATLAB/toolbox/piddesign)
+Step 2: Unzip the package into the required home folder (e.g.: MATLAB/toolbox/piddesign)
 
 Step 3: Run MATLAB
 
@@ -51,7 +51,7 @@ Step 5: Use button [Add with Subfolders...]
 
 Step 6: Find out the chosen home-folder
 
-Step 7: Use button [Save] to save the changes.
+Step 7: Use the button [Save] to save the changes.
 
 
 Alternatively, you can use [tbxmanager](http://www.tbxmanager.com/) to install PIDDESIGN by typing:
@@ -65,8 +65,8 @@ tbxmanager update piddesign
 
 ## Software initialization 
 
-The software can be run in MATLAB command window by typing: "piddesign"
-Then the main window of software is opened.
+The software can be run in the MATLAB command window by typing: "piddesign"
+Then the main window of the software is opened.
 
 ## Software termination 
 
@@ -77,15 +77,15 @@ It is recommended to shut down the software using the possibility "Shut Down" in
 
 Using the button [Identification] of the main window, the new window is open. The next window offers three identification possibilities: 
 
-* Step Response Data – enables to identify the controlled process directly from the data file. Data are obtained from the measured and recorded step response. 
+* Step Response Data – enables to identification of the controlled process directly from the data file. Data are obtained from the measured and recorded step response. 
 
 * Load the Data File – enables to run identification from the data stored in an external data file.
 
-* Process Model Data – enables to identify process model with required properties of the transfer function.
+* Process Model Data – enables to identification of the process model with required properties of the transfer function.
 
 ## Step Response Data
 
-Two windows are opened. First one contains figure with step response of output variable y(t) and control input u(t). The second one contains a table where the user must enter parameters of the identified process. 
+Two windows are opened. The first one contains a figure with the step response of output variable y(t) and control input u(t). The second one contains a table where the user must enter the parameters of the identified process. 
 
 You can choose between two types of step responses: 
 
@@ -101,7 +101,7 @@ You can choose between two types of step responses:
 
 ## Aperiodic
 
-You must enter input parameters: 
+You must enter the input parameters: 
 
 * u_0 – initial value of the input variable u(t) 
 
@@ -119,33 +119,33 @@ You must enter input parameters:
 
 * Sim_Time – simulation time 
 
-When all parameters are specified, use button [Identification]. The new window with 2 options of step response types is opened: 
+When all parameters are specified, use the button [Identification]. The new window with 2 options of step response types is opened: 
 
 * 1st Order System 
 
 * n – th Order System
 
-Using the button [1st Order System], the software makes the identification by the Strejc method to obtain aperiodic model by approximation by 1st order system. 
+Using the button [1st Order System], the software makes the identification by the Strejc method to obtain an aperiodic model by approximation by the 1st order system. 
 
 Using the button [n-th Order System], the software makes the identification by the Strejc method to obtain the aperiodic model, but this model cannot be described by 1st order transfer function. 
 
 Then 3 windows are opened: 
 
-First one contains figure with step response of output variable y(t) and the tangent line. 
+The first one contains a figure with the step response of the output variable y(t) and the tangent line. 
 
-The second one contains parameters of identified process and button [Controller Tuning]. Using this button process of controller tuning will start (see the section "Controller Tuning") 
+The second one contains the parameters of the identified process and button [Controller Tuning]. Using this button process of controller tuning will start (see the section "Controller Tuning") 
 
-Third one contains 3 other options:
+The third one contains 3 other options:
 
 * Identification Tuning – you can receive the transfer function, which generates the step response that covers the original one more precisely. The difference between the original step response and the step response obtained by the identification using the modified position of the tangent is directly displayed as a red area in the new window.
 
 * Comparison – software compares the original and identified step response graphically and analytically.
 
-* Get lower order model – you can receive the transfer function of the system by approximation of identified model by lower order model. 
+* Get lower order model – you can receive the transfer function of the system by approximation of the identified model by lower order model. 
 
 ## Damped periodic
 
- You must enter input parameters: 
+ You must enter the input parameters: 
 
  * u_0 – initial value of the input variable u(t) 
 
@@ -167,13 +167,13 @@ Third one contains 3 other options:
 
  * Sim_Time – simulation time 
 
-When all parameters are specified, use button [Identification]. Then 3 windows are opened: 
+When all parameters are specified, use the button [Identification]. Then 3 windows are opened: 
 
-First one contains figure with step response of output variable y(t). 
+The first one contains a figure with the step response of the output variable y(t). 
 
-The second one contains parameters of identified process and button [Controller Tuning]. By using this button process of controller tuning will start (see the section "Controller Tuning").
+The second one contains the parameters of the identified process and button [Controller Tuning]. By using this button process of controller tuning will start (see the section "Controller Tuning").
 
-Third one contains 2 other options:
+The third one contains 2 other options:
 
 * Identification Tuning – you can receive the transfer function, which generates the step response that covers the original one more precisely. The difference between the original step response and the step response obtained by the identification using the modified position of the tangent is directly displayed as a red area in the new window.
 
@@ -181,7 +181,7 @@ Third one contains 2 other options:
 
 ## Nonminimal phase 
 
-You must enter input parameters: 
+You must enter the input parameters: 
 
 * u_0 – initial value of the input variable u(t) 
 
@@ -207,11 +207,11 @@ You must enter input parameters:
 
 * y_Inf - final value of output variable y(t) * Sim_Time – simulation time
 
-When all parameters are specified, use button [Identification]. Then 2 windows are opened: 
+When all parameters are specified, use the button [Identification]. Then 2 windows are opened: 
 
-First one contains figure with step response of output variable y(t). 
+The first one contains a figure with the step response of the output variable y(t). 
 
-The second one contains parameters of the identified process. 1st Order System You must enter input parameters: 
+The second one contains the parameters of the identified process. 1st Order System You must enter the input parameters: 
 
 * u_0 – initial value of the input variable u(t) 
 
@@ -233,11 +233,11 @@ The second one contains parameters of the identified process. 1st Order System Y
 
 * Sim_Time – simulation time 
 
-When all parameters are specified, use button [Identification]. Then 3 windows are opened: 
+When all parameters are specified, use the button [Identification]. Then 3 windows are opened: 
 
-First one contains figure with step response of output variable y(t). 
+The first one contains a figure with the step response of the output variable y(t). 
 
-The second one contains parameters of identified process and button [Controller Tuning]. Using this button process of controller tuning will start (see the section "Controller Tuning") Third one contains 3 other options:
+The second one contains the parameters of the identified process and button [Controller Tuning]. Using this button process of controller tuning will start (see the section "Controller Tuning") Third one contains 3 other options:
 
 * Identification Tuning – you can receive the transfer function, which generates the step response that covers the original one more precisely. The difference between the original step response and the step response obtained by the identification using the modified position of the tangent is directly displayed as a red area in the new window.
 
@@ -247,7 +247,7 @@ The second one contains parameters of identified process and button [Controller 
 
 ## 1st or 2nd Order System 
 
-You must enter input parameters: 
+You must enter the input parameters: 
 
 * n – system order (possibility to choose the 1st or the 2nd order system) 
 
@@ -259,41 +259,41 @@ You must enter input parameters:
 
 * t_D – the time of the change of the output variable i.e. time delay 
 
-* y_0 – initial steady-state value of the output variable 
+* y_0 – the initial steady-state value of the output variable 
 
-* t_33 – time which corresponds to the value of output of 33% gain 
+* t_33 – time which corresponds to the value of the output of 33% gain 
 
-* t_70 - time which corresponds to the value of output of 70% gain 
+* t_70 - time which corresponds to the value of the output of 70% gain 
 
 * y_Inf – final value of output variable y(t) 
 
 * Sim_Time – simulation time
 
-When all parameters are specified, use button [Identification]. Then 3 windows are opened: 
+When all parameters are specified, use the button [Identification]. Then 3 windows are opened: 
 
-First one contains figure with step response of output variable y(t). 
+The first one contains a figure with the step response of the output variable y(t). 
 
-The second one contains parameters of identified process and button [Controller Tuning]. Using this button process of controller tuning will start (see the section "Controller Tuning").
+The second one contains the parameters of the identified process and button [Controller Tuning]. Using this button process of controller tuning will start (see the section "Controller Tuning").
 
-Third one contains 3 other options:
+The third one contains 3 other options:
 
 * Identification Tuning – you can receive the transfer function, which generates the step response that covers the original one more precisely. The difference between the original step response and the step response obtained by the identification using the modified position of the tangent is directly displayed as a red area in the new window.
 
 * Comparison – software compares the original and identified step response graphically and analytically.
 
-* Get lower order model – you can receive the transfer function of the system by approximation of identified model by lower order model (lower than 1 does not exist).
+* Get lower order model – you can receive the transfer function of the system by approximation of the identified model by lower order model (lower than 1 does not exist).
 
 ## Load the Data File
 
-The program opens the new window, where the user can comfortably find out a required data file containing recorded step-response data. The considered structure of the data file is as follows, the first column vector represents a time and the second column vector represents associated measured values of the output variable.
+The program opens a new window, where the user can comfortably find a required data file containing recorded step-response data. The considered structure of the data file is as follows, the first column vector represents a time and the second column vector represents associated measured values of the output variable.
 
-Next window shows a figure of the step response. Another window requires entering the parameter for normalization:
+The next window shows a figure of the step response. Another window requires entering the parameter for normalization:
 
 * t_0 – the time of the step change
 
-* delta_u – size of the step change
+* delta_u – the size of the step change
 
-Use the button [Normalization]. Next window shows a figure of normalized step response.
+Use the button [Normalization]. The next window shows a figure of the normalized step response.
 
 In the next window, there is a choice of data processing:
 
@@ -305,7 +305,7 @@ To obtain the aperiodic model of the controlled process, the user can directly u
 
 ## Filtration 
 
-If the loaded step–response data are noisy, the user can use the filtration before identification, simply using the button [Filtration]. Then the new window for filtration is opened. You must enter input parameters:
+If the loaded step–response data are noisy, the user can use the filtration before identification, simply using the button [Filtration]. Then the new window for filtration is opened. You must enter the input parameters:
 
 * order – order of the filter n
 
@@ -313,9 +313,9 @@ If the loaded step–response data are noisy, the user can use the filtration be
 
 User gets:
 
-* Filtration error – difference between filtered signal and origin
+* Filtration error – the difference between filtered signal and origin
 
-All entered parameters are needed to count parameters of the filter a, b. These coefficients can be counted by using different methods. It is possible to design non-recursive filter parameters (FIR).
+All entered parameters are needed to count parameters of the filter a, and b. These coefficients can be counted by using different methods. It is possible to design non-recursive filter parameters (FIR).
 Types of the recursive filter (IIR):
 
 * Butterworth
@@ -340,13 +340,13 @@ There is a choice of the method of filtration:
 
 * improved
 
-After filtration software automatically displays a graph of filtered and unfiltered signal for easier visual evaluation of filtration. 
+After filtration software automatically displays a graph of filtered and unfiltered signals for easier visual evaluation of filtration. 
 
-By using the button [Save], the user can simply store reached filtered data into the new data file for later usage. After filtration, identification can be started. 
+By using the button [Save], the user can simply store the filtered data into the new data file for later usage. After filtration, identification can be started. 
 
 ## Process Model Data 
 
-The program opens a new window for the transfer function of the known parameters of the model. User can choose type of the transfer function
+The program opens a new window for the transfer function of the known parameters of the model. Users can choose type of the transfer function
 
 * General transfer function
 
@@ -356,7 +356,7 @@ The program opens a new window for the transfer function of the known parameters
 
 ## General transfer function 
 
-You must enter input parameters: 
+You must enter the input parameters: 
 
 * NUM - numerator of the model system transfer function 
 
@@ -368,11 +368,11 @@ You must enter input parameters:
 
 To obtain the aperiodic model of the controlled process, the user can directly use the button Identification. When the damped periodic model is required, the user can simply activate the checkbox [Periodic process] and then use the button [Identification].
 
-Results of the identification will be displayed in new windows. 
+The results of the identification will be displayed in new windows. 
 
 ## Aperiodic 
 
-You must enter input parameters: 
+You must enter the input parameters: 
 
 * n - order 
 
@@ -382,12 +382,12 @@ You must enter input parameters:
 
 * Sim_Time – simulation time
 
-Software makes the identification by the Strejc method to obtain aperiodic model by approximation using the lower order system if required.
-Results of the identification will be displayed in new windows 
+The software makes the identification by the Strejc method to obtain an aperiodic model by approximation using the lower order system if required.
+The results of the identification will be displayed on new windows 
 
 ## Damped Periodic 
 
-You must enter input parameters: 
+You must enter the input parameters: 
 
 * K - gain 
 
@@ -399,7 +399,7 @@ You must enter input parameters:
 
 * Sim_Time - simulation time
 
-Results of the identification will be displayed in new windows. 
+The results of the identification will be displayed in new windows. 
 
 ## Controller Tuning 
 
@@ -407,7 +407,7 @@ Using the button [Controller Tuning] of the main window, the new window for cont
 
 Choose a type of the system on the upper side of the window. There are two options:
 
-* Transfer function by Strejc The aperiodic process can be described using transfer function by Strejc in (1) 
+* Transfer function by Strejc The aperiodic process can be described using the transfer function by Strejc in (1) 
 
 G = K/(T*s + 1)^n*exp( - D*s) (1) 
 
@@ -437,7 +437,7 @@ Inputs of the damped periodic transfer function:
 
 * D_pe - time delay 
 
-Using the button [Controller Tuning] opens the new window for PID controller tuning. The required type of the PID controller can be chosen using the associated radio-button:
+Using the button [Controller Tuning] opens the new window for PID controller tuning. The required type of PID controller can be chosen using the associated radio button:
 
 * P 
 
@@ -447,15 +447,15 @@ Using the button [Controller Tuning] opens the new window for PID controller tun
 
 * PD 
 
-and choosing the radio-button of the required class of controller tuning methods: 
+and choosing the radio button of the required class of controller tuning methods: 
 
 * Experimental methods 
 
 * Analytical methods 
 
-Using the popup menu enables to choose from the list of the available methods. 
+Using the popup menu enables us to choose from the list of available methods. 
 
-Using the button [Controller tuning] the controller with the set properties will be designed. A new window for control performance check using the simulation of control will be opened. 
+Using the button [Controller tuning] the controller with the set properties will be designed. A new window for control performance checks using the simulation of control will be opened. 
 
 ## PID Controller Parameters 
 
@@ -492,7 +492,7 @@ Input & Output parameters:
 
 ## Setpoint w(t) 
 
-In the middle left part of are shown the parameters for the setpoint tracking. Input parameters: 
+In the middle left part are shown the parameters for the setpoint tracking. Input parameters: 
 
 * W_Initial - initial value of set point 
 
@@ -502,7 +502,7 @@ In the middle left part of are shown the parameters for the setpoint tracking. I
 
 ## Disturbance r(t)
 
-In the middle right part of are shown the parameters for the disturbance rejection.
+In the middle right part are shown the parameters for the disturbance rejection.
 
 Input parameters: 
 
@@ -568,7 +568,7 @@ Using the button [Back] the previous window will be returned.
 
 In the main window of the software, you can press the [Setup] button, which opens a new window. It contains 4 options: 
 
-[Shut Down] – properly shut down the program and saved some settings, such as the language preferences or color effects. 
+[Shut Down] – properly shut down the program and save some settings, such as the language preferences or color effects. 
 
 [Reset] - restart the program PIDDESIGN. 
 
@@ -580,9 +580,9 @@ In the main window of the software, you can press the [Setup] button, which open
 ## Illustrative Examples
 
 ### Example 1.1
-_PID controller tuning for controlled system described by the known transfer function_
+_PID controller tuning for the controlled system described by the known transfer function_
 
-Using the button [Controller Tuning] of the main window, the new window for controlled system parameters design will be opened. The aperiodic process can be described using transfer function by Strejc (1). The damped periodic process can be described using the associated parameters of the transfer function (2).
+Using the button [Controller Tuning] of the main window, the new window for controlled system parameters design will be opened. The aperiodic process can be described using the transfer function by Strejc (1). The damped periodic process can be described using the associated parameters of the transfer function (2).
 
 G = K/(T*s + 1)^n*exp( - D*s)	(1)
 
@@ -609,7 +609,7 @@ G_pe = K/(T_pe^2*s + 2*ksi_pe*T_pe*s + 1)*exp( - D_pe*s)	(2)
 * D_pe - time delay
 
 Using the button [Controller Tuning] opens the new window for PID controller tuning.
-The required type of the PID controller can be chosen using the associated radio-button:
+The required type of PID controller can be chosen using the associated radio button:
 
 * P
 
@@ -619,16 +619,16 @@ The required type of the PID controller can be chosen using the associated radio
 
 * PD
 
-and choosing the radio-button of the required class of controller tuning methods:
+and choosing the radio button of the required class of controller tuning methods:
 
 * Experimental methods
 
 * Analytical methods
 
-Using the popup menu enables to choose from the list of the available methods.
+Using the popup menu enables us to choose from the list of available methods.
 
 Using the button [Controller tuning] the controller with the set properties will be designed.
-A new window for control performance check using the simulation of control will be opened.
+A new window for control performance checks using the simulation of control will be opened.
 In the upper left part of the window, the calculated parameters of the designed controller (3) are shown.
 
 Gr = (Z_R*s + Z_R/T_I + Z_R*T_D*s^2)/s	(3)
@@ -661,7 +661,7 @@ G = NUM/DEN*exp( - D*s)	(4)
 
 * D - time delay  of the controlled system
 
-In the middle left part of are shown the parameters for the setpoint tracking.
+In the middle left part are shown the parameters for the setpoint tracking.
 
 *Setpoint w(t)*
 
@@ -673,7 +673,7 @@ In the middle left part of are shown the parameters for the setpoint tracking.
 
 * W_Step_Change - time of the step change
 
-In the middle right part of are shown the parameters for the disturbance rejection.
+In the middle right part are shown the parameters for the disturbance rejection.
 
 *Disturbance r(t)*
 
